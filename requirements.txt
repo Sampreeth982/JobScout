@@ -1,0 +1,7 @@
+langchain
+langchain-google-genai
+langchain-tavily
+langgraph
+requests
+psycopg2-binary
+python-dotenv
